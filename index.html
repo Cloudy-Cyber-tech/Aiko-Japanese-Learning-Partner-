@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A luxury interactive birthday celebration for my beautiful Armenian princess, filled with love, fireworks, cake, balloons, and heartfelt wishes." />
+  <meta name="theme-color" content="#B22222" />
+  <title>Happy Birthday, My Armenian Princess ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;700;800&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader" class="loader" aria-live="polite">
+    <div class="loader-heart" aria-hidden="true">❤️</div>
+    <p>Preparing Something Special...</p>
+  </div>
+
+  <canvas id="fireworks" class="fireworks" aria-hidden="true"></canvas>
+  <div id="cursor" class="cursor" aria-hidden="true"></div>
+  <div id="sparkleTrail" class="sparkle-trail" aria-hidden="true"></div>
+  <div id="particles" class="particles" aria-hidden="true"></div>
+  <div id="balloons" class="balloons" aria-hidden="true"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+  <div id="heartRain" class="heart-rain" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="nav glass-card" aria-label="Main navigation">
+      <a href="#top" class="brand">Aiko Celebration</a>
+      <div class="nav-links">
+        <a href="#gift">Gift</a>
+        <a href="#cake">Cake</a>
+        <a href="#letter">Letter</a>
+        <a href="#armenian">Wishes</a>
+      </div>
+    </nav>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <section class="hero-content" aria-labelledby="birthday-title">
+      <p class="eyebrow">A cinematic love story begins tonight</p>
+      <h1 id="birthday-title">Happy Birthday <span>❤️</span></h1>
+      <h2>To My Beautiful Armenian Princess</h2>
+      <p class="hero-copy">May this little universe sparkle with every reason I love you: your smile, your heart, your grace, and the magic you bring into my life.</p>
+      <a class="primary-button" href="#gift">Open Your First Surprise</a>
+    </section>
+    <div class="floating-hearts" aria-hidden="true">
+      <span>♡</span><span>❤</span><span>♡</span><span>❤</span><span>♡</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="gift" class="section gift-section" aria-labelledby="gift-title">
+      <div class="section-heading glass-card">
+        <p class="eyebrow">Touch the magic</p>
+        <h2 id="gift-title">A Gift Wrapped in Love</h2>
+        <p>Click the box and let the celebration bloom around you.</p>
+      </div>
+      <button id="giftBox" class="gift-box" type="button" aria-label="Open the birthday gift">
+        <span class="gift-lid"><span class="ribbon ribbon-horizontal"></span></span>
+        <span class="gift-body"><span class="ribbon ribbon-vertical"></span></span>
+        <span class="gift-shine"></span>
+      </button>
+      <article id="giftMessage" class="gift-message glass-card" aria-live="polite">
+        <h3>For the woman who makes every day golden</h3>
+        <p>You are my favorite miracle, my softest place, and the brightest star in my sky.</p>
+      </article>
+    </section>
+
+    <section id="cake" class="section cake-section" aria-labelledby="cake-title">
+      <div class="section-heading">
+        <p class="eyebrow">Make a wish</p>
+        <h2 id="cake-title">Your Birthday Cake</h2>
+      </div>
+      <div class="cake-stage glass-card">
+        <div class="cake" aria-label="Birthday cake with candles">
+          <div class="candles">
+            <span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span>
+          </div>
+          <div class="cake-layer top"></div>
+          <div class="cake-layer middle"></div>
+          <div class="cake-layer bottom"></div>
+          <div id="smoke" class="smoke" aria-hidden="true"></div>
+        </div>
+        <button id="blowCandles" class="secondary-button" type="button">Blow the Candles</button>
+      </div>
+    </section>
+
+    <section id="letter" class="section letter-section" aria-labelledby="letter-title">
+      <div class="section-heading">
+        <p class="eyebrow">From my heart</p>
+        <h2 id="letter-title">A Love Letter</h2>
+      </div>
+      <button id="envelope" class="envelope" type="button" aria-label="Open love letter">
+        <span class="flap"></span><span class="letter-paper"></span><span class="envelope-body"></span>
+      </button>
+      <article class="letter glass-card">
+        <p id="typedLetter" class="typed-letter"></p>
+      </article>
+    </section>
+
+    <section id="armenian" class="section armenian-section" aria-labelledby="armenian-title">
+      <div class="armenian-card glass-card">
+        <p class="eyebrow">Հայկական սեր</p>
+        <h2 id="armenian-title">Շնորհավոր ծնունդդ ❤️</h2>
+        <p>Ես քեզ սիրում եմ ❤️</p>
+        <p>Happy Birthday My Love</p>
+        <p class="small">May your Armenian soul, your elegance, and your kindness always be celebrated like a jewel.</p>
+      </div>
+    </section>
+
+    <section class="section surprise-section" aria-labelledby="surprise-title">
+      <h2 id="surprise-title">One more moment of wonder</h2>
+      <button id="lastSurprise" class="primary-button surprise-button" type="button">One Last Surprise ❤️</button>
+      <div id="finalMessage" class="final-message glass-card" role="status" aria-live="polite">
+        <h2>Happy Birthday My Beautiful Armenian Princess ❤️</h2>
+        <p>May your smile always shine brighter than the stars.</p>
+        <p>I love you forever.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Made with ❤️ just for you.</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
